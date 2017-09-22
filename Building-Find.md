@@ -36,6 +36,14 @@ From Bash, run the following command:
 
 You can check that this worked by running `echo $GIT_COMMIT` - this should print out the hash.
 
+Check line endings on .SQL files
+---------------------
+
+We use Flyway to migrate the SQL between versions. This keeps a hash of the SQL upgrade file so it knows if the changes have been previously applied. However, the line endings can be different on Windows and Linux, which causes the hash to be different, so you can get errors on startup relating to the Flyway upgrade if you switch from Find built on Linux to Windows, or vice versa.
+
+As of 11.5.0, we've added .gitattributes so the SQL files will always be checked out with Linux line endings, even on Windows. This should prevent problems with switching from an official release (which uses Linux line endings) to a locally-built version which was built on Windows.
+
+However, this means that upgrading a pre-11.5.0 version built on Windows to a post-11.5.0 version built on Windows will have Flyway errors on startup. You can get around this by modifying com/hp/autonomy/frontend/find/idol/beanconfiguration/FlywayIdolConfigUpdateHandler.java to add ``` flyway.repair(); ``` before the ```  flyway.migrate(); ```, which will update the hashes in the database so migration will be successful. 
 
 Build the Application
 ---------------------
