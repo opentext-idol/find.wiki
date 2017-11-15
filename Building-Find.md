@@ -50,7 +50,7 @@ Build the Application
 
 Run the following command:
 
-    mvn package -pl core,<module> -am -Dapplication.buildNumber=$GIT_COMMIT
+    mvn package -pl <module> -am -Dapplication.buildNumber=$GIT_COMMIT
 
 where <module> is either "idol" or "hod" depending on the version of Find you're interested in.
 
