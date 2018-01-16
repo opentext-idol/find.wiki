@@ -77,6 +77,8 @@ To optimize the JavaScript and CSS resources, run Maven with the `production` pr
 
 `mvn package -Pproduction`
 
-On 11.6 and above, you can also enable generation of javascript source maps, e.g.
+You may want to speed up the build by specifying the ```skipTests``` flag.
+On 11.6 and above, you can also enable generation of javascript source maps for your optimized javascript by using the ```js.source.map``` flag, e.g.
+
   `mvn clean package -Pproduction -Djs.source.map=true`
-Similarly, you may want to speed up the build by specifying the ```-DskipTests=true``` option.
+
