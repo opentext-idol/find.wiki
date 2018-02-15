@@ -28,7 +28,7 @@ Your ~/.npmrc should contain e.g.
     proxy=http://web-proxy.bbn.hpecorp.net:8080/
     https-proxy=http://web-proxy.bbn.hpecorp.net:8080/
 
-Your ~/.m2/settings.xml should have a <proxies><proxy> section configured as well, see https://maven.apache.org/guides/mini/guide-proxies.html 
+Your ~/.m2/settings.xml should have a `<proxies>` section configured as well, see https://maven.apache.org/guides/mini/guide-proxies.html 
 
 Get the code
 ------------
