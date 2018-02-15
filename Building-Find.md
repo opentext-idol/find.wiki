@@ -12,7 +12,7 @@ Proxies
 ------------
 If you're behind a proxy, you may have to configure your proxy settings for the build tools.
 
-If you're on Linux, you can use e.g.
+If you're on Linux, or using Git Bash on Windows, you can use e.g.
 
     export http_proxy=http://web-proxy.sdc.hpecorp.net:8080; export https_proxy=http://web-proxy.sdc.hpecorp.net:8080; 
 
