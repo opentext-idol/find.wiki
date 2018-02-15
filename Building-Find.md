@@ -11,6 +11,7 @@ Building Find requires the following to be installed:
 Proxies
 ------------
 If you're behind a proxy, you may have to configure your proxy settings for the build tools.
+Replace the proxy URL below with your actual proxy.
 
 If you're on Linux, or using Git Bash on Windows, you can use e.g.
 
