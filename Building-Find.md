@@ -19,7 +19,7 @@ If you're on Linux, you can use e.g.
 Your ~/.bowerrc should contain e.g.
 
     {
-       "proxy":"http://web-proxy.sdc.hpecorp.net:8080",
+      "proxy":"http://web-proxy.sdc.hpecorp.net:8080",
       "https-proxy":"http://web-proxy.sdc.hpecorp.net:8080"
     }
 
