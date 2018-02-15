@@ -8,6 +8,28 @@ Building Find requires the following to be installed:
 * [NodeJS](http://nodejs.org)
 * [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
+Proxies
+------------
+If you're behind a proxy, you may have to configure your proxy settings for the build tools.
+
+If you're on Linux, you can use e.g.
+
+  export http_proxy=http://web-proxy.sdc.hpecorp.net:8080; export https_proxy=http://web-proxy.sdc.hpecorp.net:8080; 
+
+Your ~/.bowerrc should contain e.g.
+
+    {
+       "proxy":"http://web-proxy.sdc.hpecorp.net:8080",
+      "https-proxy":"http://web-proxy.sdc.hpecorp.net:8080"
+    }
+
+Your ~/.npmrc should contain e.g.
+
+    proxy=http://web-proxy.bbn.hpecorp.net:8080/
+    https-proxy=http://web-proxy.bbn.hpecorp.net:8080/
+
+Your ~/.m2/settings.xml should have a <proxies><proxy> section configured as well, see https://maven.apache.org/guides/mini/guide-proxies.html 
+
 Get the code
 ------------
 
