@@ -14,7 +14,7 @@ If you're behind a proxy, you may have to configure your proxy settings for the 
 
 If you're on Linux, you can use e.g.
 
-  export http_proxy=http://web-proxy.sdc.hpecorp.net:8080; export https_proxy=http://web-proxy.sdc.hpecorp.net:8080; 
+    export http_proxy=http://web-proxy.sdc.hpecorp.net:8080; export https_proxy=http://web-proxy.sdc.hpecorp.net:8080; 
 
 Your ~/.bowerrc should contain e.g.
 
