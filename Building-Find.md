@@ -16,14 +16,14 @@ If you're on Linux, you can use e.g.
 
     export http_proxy=http://web-proxy.sdc.hpecorp.net:8080; export https_proxy=http://web-proxy.sdc.hpecorp.net:8080; 
 
-Your ~/.bowerrc should contain e.g.
+Your [~/.bowerrc](https://bower.io/docs/config/) should contain e.g.
 
     {
       "proxy":"http://web-proxy.sdc.hpecorp.net:8080",
       "https-proxy":"http://web-proxy.sdc.hpecorp.net:8080"
     }
 
-Your ~/.npmrc should contain e.g.
+Your [~/.npmrc](https://docs.npmjs.com/misc/config) should contain e.g.
 
     proxy=http://web-proxy.bbn.hpecorp.net:8080/
     https-proxy=http://web-proxy.bbn.hpecorp.net:8080/
