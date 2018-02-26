@@ -4,7 +4,7 @@ If you want to translate/localize/internationalize Find into another language, t
 
 Find uses [Require.js](http://requirejs.org/) for loading JavaScript modules.  Require has a `i18n` (short for "internationalization") module for translating web applications.  The documentation is [here](http://requirejs.org/docs/api.html#i18n).
 
-When a user navigates to the Find web application, the Find code "requires" the internationization bundle.  Internally, the `i18n` plugin reads the browser's locale and checks to see if there is a translation for that language - if there isn't, the default language bundle is used.
+When a user navigates to the Find web application, the Find code "requires" the internationalization bundle.  Internally, the `i18n` plugin reads the [browser's locale](chrome://settings/languages) and checks to see if there is a translation for that language - if there isn't, the default language bundle is used.
 
 # Adding a new language bundle
 
