@@ -98,9 +98,12 @@ Build Profiles
 
 To optimize the JavaScript and CSS resources, run Maven with the `production` profile, like so:
 
-`mvn package -Pproduction`
+`mvn clean package -Pproduction`
 
-You may want to speed up the build by specifying the ```skipTests``` flag.
+You may want to speed up the build by specifying the ```skipTests``` flag. 
+
+In most cases you won't need the ```clean``` step, but try adding it if your changes don't seem to have any effect in the output find.war (e.g. changes to ```core``` not being picked up, or a previously-compiled Java .class file remaining in the output despite the .java source file being deleted).
+
 On 11.6 and above, you can also enable generation of javascript source maps for your optimized javascript by using the ```js.source.map``` flag, e.g.
 
   `mvn clean package -Pproduction -Djs.source.map=true`
