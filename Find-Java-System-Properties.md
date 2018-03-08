@@ -10,6 +10,8 @@ Find uses Java System Properties to configure some runtime settings.
 
 - `hp.find.home` - Path to the "home" directory for Find to store config files and logs in, e.g `-Dhp.find.home=/opt/find/home`, or `-Dhp.find.home=C:\HPE\Find`.  Have a look at [[Home-directory]] for details on how to create the home directory.
 
+  (on 11.6 and above, this has been superceded by `idol.find.home`, but `hp.find.home` is still supported for backwards compatibility)
+
 ## Optional
 
 - `server.port` - The port to run Find on (defaults to 8080).
