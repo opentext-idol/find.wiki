@@ -36,9 +36,11 @@ Get the code
 
 First, we use Git to clone Find from GitHub.  From your command line (hint: Git Bash is better than the Windows Command Prompt), run:
 
-`git clone https://github.com/hpe-idol/find.git`
+`git clone https://github.com/hpe-idol/find.git` --branch=master
 
-By default, this will create a folder called `find` with the `master` branch checked out. Inside this folder will be a webapp directory containing the Maven project.
+By default, this will create a folder called `find` with the `master` branch checked out. Change the --branch option if you want to build a different branch.
+
+Inside this folder will be a webapp directory containing the Maven project.
 
 Change your current directory to be the new `webapp` folder:
 
