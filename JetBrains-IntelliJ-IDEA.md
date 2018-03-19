@@ -2,6 +2,8 @@ Notes on how to run Find from [JetBrains IntelliJ IDEA](https://www.jetbrains.co
 
 # IntelliJ 14 Ultimate
 
+You should install the Lombok plugin if you plan to view / edit the code in IntelliJ, since Lombok annotations like @Data are used extensively throughout the code and you'll get lots of false-positive 'errors' otherwise.
+
 ## Run Configuration for IDOL
 
 - Create a new Run/Debug Configuration of the `Spring Boot` type
