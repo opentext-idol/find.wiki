@@ -28,7 +28,7 @@ Map settings are configured in the "map" section of the config.json file. An exa
 - **enabled** - either `true` or `false` to enable or disable geolocation functionality.
 - **attribution** - The attribution is an optional text or HTML string rendered in the bottom right corner of the map (for example, "© Awesome Maps 2016"). This may be required by your tile server provider.
 - **tileUrlTemplate** - The tile server URL template is the full Slippy Map Tilenames (SXYZ) URL for requesting a tile from an accessible tile server, with the x, y and z coordinates and s server replaced with curly brace variables. For example: `https://{s}maps.example.com/tiles/{z}/{x}/{y}.png`.
-- **resultsStep** - If using HPE IDOL this is the amount of results to load in each iteration of the search.
+- **resultsStep** - If using Micro Focus IDOL this is the amount of results to load in each iteration of the search.
 
 ## initialLocation
 This sets the location that the map will centre to while results are being loaded.

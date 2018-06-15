@@ -1,6 +1,6 @@
 # What is Find?
 
-Find is an end-user search interface for [HPE IDOL](http://www8.hp.com/uk/en/software-solutions/information-data-analytics-idol/index.html) and [Haven OnDemand](https://www.havenondemand.com)
+Find is an end-user search interface for [Micro Focus IDOL](http://www8.hp.com/uk/en/software-solutions/information-data-analytics-idol/index.html) and [Haven OnDemand](https://www.havenondemand.com)
 
 # Guide
 
@@ -58,4 +58,4 @@ We have two types of tags - fixed tags that track a specific version (e.g. `v1.0
 If you want to contribute to Find, please open a pull request and send us some comments about your change.  No promises that we'll accept it, but we will reply at least.  We would strongly recommend opening a ticket first to discuss what you want to change, as it might be something that we're already working on! :smile: 
 
 # Support
-If you are an HPE IDOL Express or HPE IDOL Premium customer, support for Find is available to you via Customer Support, but only if you are running a version of Find which is distributed on the Big Data Download Center.  **No support is provided for the open source version of Find.**
+If you are an Micro Focus IDOL Express or Micro Focus IDOL Premium customer, support for Find is available to you via Customer Support, but only if you are running a version of Find which is distributed on the Big Data Download Center.  **No support is provided for the open source version of Find.**

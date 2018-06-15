@@ -2,7 +2,7 @@
 
 So you've made some changes to Find and want to deploy them.  This is the page for you!
 
-You need to understand that before you **start** the Find webapp, you need to choose whether you want to run it against HPE IDOL or Haven OnDemand.
+You need to understand that before you **start** the Find webapp, you need to choose whether you want to run it against Micro Focus IDOL or Haven OnDemand.
 
 # Building Find
 

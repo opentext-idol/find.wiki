@@ -2,7 +2,7 @@
 
 So you've made some changes to Find and want to test them.  This is the page for you!
 
-You need to understand that before you **start** the Find webapp, you need to choose whether you want to run it against HPE IDOL or Haven OnDemand.
+You need to understand that before you **start** the Find webapp, you need to choose whether you want to run it against Micro Focus IDOL or Haven OnDemand.
 
 For the purposes of this guide, we're assuming that you've already cloned Find from GitHub and installed all of the dependencies.  If you haven't, go and follow the steps on the [Building Find](https://github.com/microfocus-idol/find/wiki/Building-Find) Wiki page.
 

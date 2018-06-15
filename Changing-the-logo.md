@@ -1,8 +1,8 @@
-Find has a couple of "HPE Find" logos.  Let's look at how to change them.
+Find has a couple of "Micro Focus Find" logos.  Let's look at how to change them.
 
 # 1. Find the image files
 
-Navigate to [core/src/main/public/static/img](https://github.com/microfocus-idol/find/tree/master/core/src/main/public/static/img)
+Navigate to [webapp/core/src/main/public/static/img](https://github.com/microfocus-idol/find/tree/master/webapp/core/src/main/public/static/img)
 
 You will see several `.png` image files.  Open them up and familiarize yourself with which are which.
 
@@ -16,6 +16,6 @@ Follow the steps in [[Running a Development Copy of Find]].  Load Find in a web 
 
 # 4. Adjust the styling
 
-If the logos don't display correctly, you might need to adjust the CSS.
+If the logos don't display correctly, you might need to adjust the CSS, which comes from the LESS.
 
-Navigate to [core/src/main/public/static/css](https://github.com/microfocus-idol/find/tree/master/core/src/main/public/static/css) and load `app-include.css`.  Search in the file for the filenames of the images that you have replaced, e.g. `Find_Logo_lge.png`.  This will bring up the rules that control the display of the images.  Adjust the `width` and `height` to match the dimensions of the image.
+Navigate to [core/src/main/resources/less/views/](https://github.com/microfocus-idol/find/tree/master/webapp/core/src/main/resources/less/views/) and load `animated-find-search.less`.  Search in the file for the filenames of the images that you have replaced, e.g. `MF_logo.png`.  This will bring up the rules that control the display of the images.  Adjust the `width` and `height` to match the dimensions of the image.

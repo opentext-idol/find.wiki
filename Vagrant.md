@@ -1,6 +1,6 @@
 ## What is it?
 
-HPE Find includes a [Vagrant](http://vagrantup.com) file, which will provision an Ubuntu 12.04 VM running a [Redis](http://redis.io/) server for storing user sessions.
+Micro Focus Find includes a [Vagrant](http://vagrantup.com) file, which will provision an Ubuntu 12.04 VM running a [Redis](http://redis.io/) server for storing user sessions.
 
 The Vagrantfile requires several plugins, which will be installed automatically if they are not installed already.
 
