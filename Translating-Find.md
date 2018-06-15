@@ -10,7 +10,7 @@ When a user navigates to the Find web application, the Find code "requires" the 
 
 Let's translate Find into French.
 
-1. Navigate to the Find i18n bundles directory: [core/src/main/public/static/js/find/nls/root/](https://github.com/hpe-idol/find/blob/master/webapp/core/src/main/public/static/js/find/nls/root/)
+1. Navigate to the Find i18n bundles directory: [core/src/main/public/static/js/find/nls/root/](https://github.com/microfocus-idol/find/blob/master/webapp/core/src/main/public/static/js/find/nls/root/)
 2. Open `bundle.js` - this is the master list of all translations - `root` is the default language, and an `en-gb` dummy translation has been provided as an example.
 3. Add a new key-value pair to `bundle.js`.  The key should be the [RFC 1766](https://www.ietf.org/rfc/rfc1766.txt) language tag (e.g. `fr-ca` for French (Canadian), `nv` for Navajo, etc).  The value should be `true`, to enable the new translation.
 4. Add the same key-value pair to `errors.js` and `indexes.js`.

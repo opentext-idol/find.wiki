@@ -36,7 +36,7 @@ This sets the location that the map will centre to while results are being loade
 - **longitude** - The longitude of where the map should be centred when first loaded.  
 
 ## locationFields
-An array specifying data sets to display on the map. Each set specifies which IDOL fields contain the longitude and latitude, and how they should be displayed. The location fields used must be also specified in the `fieldsInfo` section of the configuration with the same name as they have here. See [here](https://github.com/hpe-idol/find/wiki/Field-usage-in-Find-10.11-for-IDOL).
+An array specifying data sets to display on the map. Each set specifies which IDOL fields contain the longitude and latitude, and how they should be displayed. The location fields used must be also specified in the `fieldsInfo` section of the configuration with the same name as they have here. See [here](https://github.com/microfocus-idol/find/wiki/Field-usage-in-Find-10.11-for-IDOL).
 
 - **displayName** - The name the user will see for this location field.    
 - **latitudeField** - The IDOL field that will be used for the latitude.    

@@ -36,11 +36,11 @@ Get the code
 
 First, we use Git to clone Find from GitHub.  From your command line (hint: Git Bash is better than the Windows Command Prompt), run:
 
-`git clone https://github.com/hpe-idol/find.git --branch=master`
+`git clone https://github.com/microfocus-idol/find.git --branch=master`
 
 By default, this will create a folder called `find` with the `master` branch checked out. 
 
-Change the `--branch` option if you want to build a different branch, e.g. if you've been given a link with _/tree/_ in it like https://github.com/hpe-idol/find/tree/develop , that refers to the _develop_ branch and you'd use `git clone https://github.com/hpe-idol/find.git --branch=develop` instead.
+Change the `--branch` option if you want to build a different branch, e.g. if you've been given a link with _/tree/_ in it like https://github.com/microfocus-idol/find/tree/develop , that refers to the _develop_ branch and you'd use `git clone https://github.com/microfocus-idol/find.git --branch=develop` instead.
 
 Inside this folder will be a webapp directory containing the Maven project.
 
