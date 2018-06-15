@@ -1,4 +1,8 @@
-Find has a couple of "Micro Focus Find" logos.  Let's look at how to change them.
+Find has a couple of "Micro Focus Find" logos.  
+
+If you log in as a user with the FindAdmin role, you will have access to the Settings -> Customization options in the top right. This allows changing the Find logos; but you can't change the width / height.
+
+If you want to change the default logo or styling, you can build your own version as follows:
 
 # 1. Find the image files
 
@@ -18,4 +22,4 @@ Follow the steps in [[Running a Development Copy of Find]].  Load Find in a web 
 
 If the logos don't display correctly, you might need to adjust the CSS, which comes from the LESS.
 
-Navigate to [core/src/main/resources/less/views/](https://github.com/microfocus-idol/find/tree/master/webapp/core/src/main/resources/less/views/) and load `animated-find-search.less`.  Search in the file for the filenames of the images that you have replaced, e.g. `MF_logo.png`.  This will bring up the rules that control the display of the images.  Adjust the `width` and `height` to match the dimensions of the image.
+Navigate to [core/src/main/resources/less/views/](https://github.com/microfocus-idol/find/tree/master/webapp/core/src/main/resources/less/views/) and load `animated-find-search.less`.  Edit the .find-logo-large or .find-logo-small rules that control the display of the images.  Adjust the `width` and `height` to match the dimensions of the image.
