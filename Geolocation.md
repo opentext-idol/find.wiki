@@ -39,8 +39,12 @@ This sets the location that the map will centre to while results are being loade
 An array specifying data sets to display on the map. Each set specifies which IDOL fields contain the longitude and latitude, and how they should be displayed. The location fields used must be also specified in the `fieldsInfo` section of the configuration with the same name as they have here. See [here](https://github.com/microfocus-idol/find/wiki/Field-usage-in-Find-10.11-for-IDOL).
 
 - **displayName** - The name the user will see for this location field.    
-- **latitudeField** - The IDOL field that will be used for the latitude.    
-- **longitudeField** - The IDOL field that will be used for the longitude.  
+- **latitudeField** - The field from ``fieldsInfo`` that will be used for the latitude.    
+- **longitudeField** - The field from ``fieldsInfo`` that will be used for the longitude.  
 - **iconName** - The name of the glyphicon to be used for the marker.  
 - **iconColor** - Sets the color of the glyphicon inside the marker, must be either `black` or `white`.  
 - **markerColor** - Sets the colour of the map marker, this must be one of: `red`, `darkred`, `orange`, `green`, `darkgreen`, `blue`, `purple`, `darkpuple`, `cadetblue`.
+
+Alternatively, you can replace **latitudeField** and **longitudeField** with **geoindexField**, which is a field in ``fieldsInfo`` which should refer to a unified geospatial field in IDOL. Geospatial fields (WKT support for polygons and points) was added to IDOL in 12.0.0.
+
+See the IDOL Find admin guide for details.
