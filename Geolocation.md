@@ -45,6 +45,6 @@ An array specifying data sets to display on the map. Each set specifies which ID
 - **iconColor** - Sets the color of the glyphicon inside the marker, must be either `black` or `white`.  
 - **markerColor** - Sets the colour of the map marker, this must be one of: `red`, `darkred`, `orange`, `green`, `darkgreen`, `blue`, `purple`, `darkpuple`, `cadetblue`.
 
-Alternatively, you can replace **latitudeField** and **longitudeField** with **geoindexField**, which is a field in ``fieldsInfo`` which should refer to a unified geospatial field in IDOL. Geospatial fields (WKT support for polygons and points) was added to IDOL in 12.0.0.
+Alternatively, you can replace **latitudeField** and **longitudeField** with **geoindexField**, which should be a field in ``fieldsInfo`` referring to a unified geospatial field in IDOL. Geospatial fields (WKT support for polygons and points) was added to IDOL in 12.0.0.
 
-See the IDOL Find admin guide for details.
+See the IDOL Find Admin guide for details.
