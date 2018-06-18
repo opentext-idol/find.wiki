@@ -1,6 +1,6 @@
 # What is Find?
 
-Find is an end-user search interface for [Micro Focus IDOL](http://www8.hp.com/uk/en/software-solutions/information-data-analytics-idol/index.html) and [Haven OnDemand](https://www.havenondemand.com)
+Find is an end-user search interface for [Micro Focus IDOL](https://software.microfocus.com/en-us/products/information-data-analytics-idol/overview) and [Haven OnDemand](https://www.havenondemand.com)
 
 # Guide
 
