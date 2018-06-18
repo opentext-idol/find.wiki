@@ -17,4 +17,4 @@ Assuming that your Find user is called `find`, and is in a group called `find`:
 
 # Configuring Find to use the home directory
 
-See the [[Java System Properties|Find-Java-System-Properties]] page for details about how to configure the `hp.find.home` system property.
+See the [[Java System Properties|Find-Java-System-Properties]] page for details about how to configure the `idol.find.home` system property.

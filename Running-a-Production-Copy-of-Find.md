@@ -18,7 +18,7 @@ You will need to create a home directory for Find - have a look at [[Home-direct
 
 From a command prompt, run:
 
-`java -Dhp.find.home=<path_to_find_home_directory> -jar find.war`
+`java -Didol.find.home=<path_to_find_home_directory> -jar find.war`
 
 ## Better way
 

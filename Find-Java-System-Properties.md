@@ -8,15 +8,16 @@ Find uses Java System Properties to configure some runtime settings.
 
 ## Required
 
-- `hp.find.home` - Path to the "home" directory for Find to store config files and logs in, e.g `-Dhp.find.home=/opt/find/home`, or `-Dhp.find.home=C:\HPE\Find`.  Have a look at [[Home-directory]] for details on how to create the home directory.
+- `idol.find.home` - Path to the "home" directory for Find to store config files and logs in, e.g `-Didol.find.home=/opt/find/home`, or `-Didol.find.home=C:\HPE\Find`.  Have a look at [[Home-directory]] for details on how to create the home directory.
 
-  (on 11.6 and above, this has been superceded by `idol.find.home`, but `hp.find.home` is still supported for backwards compatibility)
+  (`hp.find.home` was used on 11.5 and below, and is still supported for backwards compatibility)
 
 ## Optional
 
 - `server.port` - The port to run Find on (defaults to 8080).
 - `server.session.timeout` - The session timeout in seconds (defaults to 3600).
-- `hp.find.enableBi` - Property to control BI functionality. Set this to false to disable BI functionality for all users (defaults to true). This will disable database creation or prevent access to an existing database.
+- `idol.find.enableBi` - Property to control BI functionality. Set this to false to disable BI functionality for all users (defaults to true). This will disable database creation or prevent access to an existing database.
+  (`hp.find.enableBi` was used on 11.5 and below, and is still supported for backwards compatibility)
 
 ### Database
 
@@ -30,7 +31,8 @@ Find uses a relational database to store users' saved searches. By default, this
 
 ### Clustering
 
-- `hp.find.persistentState` - possible values are `INMEMORY` (which is the default) or `REDIS`.  We've not documented how to use Find with Redis yet, so ignore this for now.
+- `idol.find.persistentState` - possible values are `INMEMORY` (which is the default) or `REDIS`.  We've not documented how to use Find with Redis yet, so ignore this for now.
+  (`hp.find.persistentState` was used on 11.5 and below, and is still supported for backwards compatibility)
 
 ### HTTP Proxy Configuration
 - `find.https.proxyHost` - the hostname of the proxy server that Find needs to use to contact havenondemand.com over HTTPS, e.g `proxy.corp.example.com`
