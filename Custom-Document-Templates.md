@@ -1,1 +1,1 @@
-Please refer to the 'Configure Templates' section of the Find Admin guide available from the Micro Focus downloads page.
+Please refer to the 'Configure Templates' section of the Find Admin Guide from the [Micro Focus IDOL documentation](https://www.microfocus.com/documentation/idol/) for the version of Find that you're using, e.g. [12.0](https://www.microfocus.com/documentation/idol/IDOL_12_0/Find_12.0_Documentation.zip).
