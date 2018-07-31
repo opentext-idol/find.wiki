@@ -4,6 +4,12 @@ Find is an end-user search interface for [Micro Focus IDOL](http://www8.hp.com/u
 
 # Guide
 
+## Find Admin Guide
+
+There is a Find Admin Guide on the [Micro Focus IDOL documentation page](https://www.microfocus.com/documentation/idol/) . Please use the version appropriate for the version of Find that you're using, e.g. [12.0](https://www.microfocus.com/documentation/idol/IDOL_12_0/Find_12.0_Documentation.zip).
+
+You can get official builds of Find from the Micro Focus product downloads page; this wiki is mainly for people who want to build it themselves to apply their own modifications. 
+
 ## Compiling and Running Find
 
 ### Basics
