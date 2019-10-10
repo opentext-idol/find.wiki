@@ -14,6 +14,8 @@ It's important to run the `install` step, as this "installs" the modules to your
 
 ## Step Two: Use Spring Boot to run a local server
 
+Find runs on Java 8 or 11.
+
 - `cd` into either `hod` or `idol`, depending on whether you want to run Find against Haven OnDemand or IDOL.
 - Run `mvn spring-boot:run -Didol.find.home=<path_to_find_home_directory>`.  You will need to create a home directory for Find - have a look at [[Home-directory]].
 
