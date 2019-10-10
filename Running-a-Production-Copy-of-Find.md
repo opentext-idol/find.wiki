@@ -12,6 +12,8 @@ When building, you should specify the Maven `production` profile with `-Pproduct
 
 # Run the application
 
+Find runs on Java 8 or 11.
+
 You will need to create a home directory for Find - have a look at [[Home-directory]].
 
 ## Easy way
