@@ -90,7 +90,7 @@ You should see lots of scrolling text, followed by a large `BUILD SUCCESS` messa
 If this doesn't work, check that you've installed everything correctly:
 - `mvn -version` should give you a version higher than 3 (e.g. "3.2.3")
 - `java -version` should give you a version higher than 1.8.0 (e.g. "1.8.0_65")
-- `node -v` should give you a version higher than 0.12 (e.g. "v0.12.0")
+- `node -v` should give you a version higher than 8.9 (e.g. "v12.13.0")
 
 Output Files
 ------------
