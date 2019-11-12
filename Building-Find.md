@@ -91,6 +91,7 @@ If this doesn't work, check that you've installed everything correctly:
 - `mvn -version` should give you a version higher than 3 (e.g. "3.2.3")
 - `java -version` should give you a version higher than 1.8.0 (e.g. "1.8.0_65")
 - `node -v` should give you a version higher than 8.9 (e.g. "v12.13.0")
+- `npm -v` should give you a version higher than 5.7.1 (eg. "6.12.1") (bundled with NodeJS 10)
 
 Output Files
 ------------
