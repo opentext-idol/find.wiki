@@ -25,7 +25,6 @@ You can get official builds of Find from the Micro Focus product downloads page;
 ## Modifying Find
 
 - [[Changing the logo]]
-- [[Custom Document Templates]]
 - [[Translating Find]]
 
 # What license does it use?
