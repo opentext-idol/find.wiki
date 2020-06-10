@@ -17,10 +17,6 @@
 - [[Configuring Find for IDOL]]
 - [[Find User Roles]]
 
-# Configuring Find for HavenOnDemand
-
-- [[Configuring Find for Haven OnDemand]]
-
 # Modifying Find
 
 - [[Changing the logo]]
