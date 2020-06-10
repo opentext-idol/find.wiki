@@ -2,28 +2,26 @@
 
 So you've made some changes to Find and want to test them.  This is the page for you!
 
-You need to understand that before you **start** the Find webapp, you need to choose whether you want to run it against Micro Focus IDOL or Haven OnDemand.
-
 For the purposes of this guide, we're assuming that you've already cloned Find from GitHub and installed all of the dependencies.  If you haven't, go and follow the steps on the [Building Find](https://github.com/microfocus-idol/find/wiki/Building-Find) Wiki page.
 
 ## Step One: Compile and Install the modules
 
 - `mvn install`
 
-It's important to run the `install` step, as this "installs" the modules to your local Maven repository.  This makes the `core` module available for `idol` and `hod` to use as a dependency.
+It's important to run the `install` step, as this "installs" the modules to your local Maven repository.  This makes the `core` module available for `idol` to use as a dependency.
 
 ## Step Two: Use Spring Boot to run a local server
 
 Find runs on Java 8 or 11.
 
-- `cd` into either `hod` or `idol`, depending on whether you want to run Find against Haven OnDemand or IDOL.
+- `cd` into either `idol`.
 - Run `mvn spring-boot:run -Didol.find.home=<path_to_find_home_directory>`.  You will need to create a home directory for Find - have a look at [[Home-directory]].
 
 Any changes you make to Java files will be recompiled and redeployed automatically.
 
 ## Step Three: Use Grunt to keep HTML, CSS, and JavaScript files up to date
 
-From your `hod` or `idol` folder (as appropriate), run the following command:
+From your `idol` folder, run the following command:
 
 - `grunt copy-resources`
 
@@ -35,4 +33,4 @@ This will take any changes you make to static files (HTML, CSS, JavaScript, imag
 
 Any code changes you make will appear after a short delay (should be less than a couple of seconds) - refresh your browser to pick up client side changes.
 
-You now want to read either [[Configuring Find for IDOL]] or [[Configuring Find for Haven OnDemand]] to get Find configured.
+You now want to read [[Configuring Find for IDOL]] to get Find configured.
