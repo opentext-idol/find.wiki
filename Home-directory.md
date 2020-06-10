@@ -14,7 +14,3 @@ Assuming that your Find user is called `find`, and is in a group called `find`:
     $ mkdir /opt/findhome
     $ chown find:find /opt/findhome
     $ chmod u+rwx /opt/findhome
-
-# Configuring Find to use the home directory
-
-See the [[Java System Properties|Find-Java-System-Properties]] page for details about how to configure the `idol.find.home` system property.
