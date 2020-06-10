@@ -15,19 +15,19 @@ Replace the proxy URL below with your actual proxy.
 
 If you're on Linux, or using Git Bash on Windows, you can use e.g.
 
-    export http_proxy=http://web-proxy.sdc.hpecorp.net:8080; export https_proxy=http://web-proxy.sdc.hpecorp.net:8080; 
+    export http_proxy=http://proxy.example.com:8080; export https_proxy=http://proxy.example.com:8080; 
 
 Your [~/.bowerrc](https://bower.io/docs/config/) should contain e.g.
 
     {
-      "proxy":"http://web-proxy.sdc.hpecorp.net:8080",
-      "https-proxy":"http://web-proxy.sdc.hpecorp.net:8080"
+      "proxy":"http://proxy.example.com:8080",
+      "https-proxy":"http://proxy.example.com:8080"
     }
 
 Your [~/.npmrc](https://docs.npmjs.com/misc/config) should contain e.g.
 
-    proxy=http://web-proxy.bbn.hpecorp.net:8080/
-    https-proxy=http://web-proxy.bbn.hpecorp.net:8080/
+    proxy=http://proxy.example.com:8080/
+    https-proxy=http://proxy.example.com:8080/
 
 Your ~/.m2/settings.xml should have a `<proxies>` section configured as well, see https://maven.apache.org/guides/mini/guide-proxies.html 
 
