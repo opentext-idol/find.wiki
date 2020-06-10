@@ -19,11 +19,8 @@ You can get official builds of Find from the Micro Focus product downloads page;
 
 ### Advanced
 
-- [[Heroku Deployment Guide]] - how to run Find on Heroku, if that's something you want to do
 - [[Understanding the Code Structure]] - info about what's going on under the surface
-- [[Vagrant]] - how to set up the Find backend virtual machine with Vagrant
 - [[JetBrains IntelliJ IDEA]] - setting up the IntelliJ IDE to run Find
-- [[Documents Duplication]] - How to prevent documents with the same references being obscured.
 
 ## Modifying Find
 
