@@ -1,6 +1,6 @@
 # What is Find?
 
-Find is an end-user search interface for [Micro Focus IDOL](https://software.microfocus.com/en-us/products/information-data-analytics-idol/overview)
+Find is an end-user search interface for [Micro Focus IDOL](https://software.microfocus.com/en-us/products/information-data-analytics-idol/overview).
 
 # Guide
 
