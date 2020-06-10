@@ -8,7 +8,7 @@
 
 Find consists of four  modules:
 
-- `core` contains the core application components which are not specific to either Haven OnDemand or IDOL.  When built, it created a jar file that is imported by the `idol` and `hod` modules
+- `core` contains the core application components which are not specific to either IDOL.  When built, it created a jar file that is imported by the `idol` module
 - `idol` contains the IDOL-specific code.  When built, it creates an executable war file for running against IDOL.
 - `on-prem-dist` is responsible for packaging the IDOL artifacts into a zip file for distribution.
 
