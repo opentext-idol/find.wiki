@@ -4,20 +4,12 @@
 
 - [[Building Find]]
 - [[Running a Development Copy of Find]]
-- [[Find Java System Properties]]
 
 ## Advanced
 - [[Understanding the Code Structure]]
-- [[Vagrant]]
 - [[JetBrains IntelliJ IDEA]]
-
-# Configuring Find for IDOL
-
-- [[Configuring Find for IDOL]]
-- [[Find User Roles]]
 
 # Modifying Find
 
 - [[Changing the logo]]
-- [[Custom Document Templates]]
 - [[Translating Find]]
