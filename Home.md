@@ -16,7 +16,7 @@ You can get official builds of Find from the Micro Focus product downloads page;
 
 - [[Building Find]] - how to get the code and compile a copy of Find
 - [[Running a Development Copy of Find]] - how to test your changes
-- [[Running a Production Copy of Find]] - how to deploy your changed version of Find
+- To run a production copy of Find, refer to the Find Admin guide (above)
 
 ### Advanced
 - [[Heroku Deployment Guide]] - how to run Find on Heroku, if that's something you want to do
