@@ -4,7 +4,6 @@
 
 - [[Building Find]]
 - [[Running a Development Copy of Find]]
-- [[Running a Production Copy of Find]]
 - [[Find Java System Properties]]
 
 ## Advanced
