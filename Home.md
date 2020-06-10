@@ -6,7 +6,7 @@ Find is an end-user search interface for [Micro Focus IDOL](https://software.mic
 
 ## Find Admin Guide
 
-There is a Find Admin Guide on the [Micro Focus IDOL documentation page](https://www.microfocus.com/documentation/idol/) . Please use the version appropriate for the version of Find that you're using, e.g. [12.0](https://www.microfocus.com/documentation/idol/IDOL_12_0/Find_12.0_Documentation.zip).
+There is a Find Admin Guide on the [Micro Focus IDOL documentation page](https://www.microfocus.com/documentation/idol/) . Please use the version appropriate for the version of Find that you're using, e.g. [12.0](https://www.microfocus.com/documentation/idol/IDOL_12_0/Find_12.0_Documentation.zip).  This explains how to run a production copy of Find, and how to configure the application.
 
 You can get official builds of Find from the Micro Focus product downloads page; this wiki is mainly for people who want to build it themselves to apply their own modifications. 
 
@@ -16,20 +16,14 @@ You can get official builds of Find from the Micro Focus product downloads page;
 
 - [[Building Find]] - how to get the code and compile a copy of Find
 - [[Running a Development Copy of Find]] - how to test your changes
-- To run a production copy of Find, refer to the Find Admin guide (above)
 
 ### Advanced
+
 - [[Heroku Deployment Guide]] - how to run Find on Heroku, if that's something you want to do
 - [[Understanding the Code Structure]] - info about what's going on under the surface
 - [[Vagrant]] - how to set up the Find backend virtual machine with Vagrant
 - [[JetBrains IntelliJ IDEA]] - setting up the IntelliJ IDE to run Find
 - [[Documents Duplication]] - How to prevent documents with the same references being obscured.
-
-## Configuring Find
-
-- [[Find Java System Properties]] - changing some runtime settings
-- [[Configuring Find for IDOL]] - guide to the Find for IDOL config file
-- [[Find User Roles]] - letting people log into Find
 
 ## Modifying Find
 
