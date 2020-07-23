@@ -24,3 +24,9 @@ The `root` language bundle is used as a default.  Changing the language of the d
 
 1. Follow the steps for "Adding a new language bundle", to add a new `en-us` language bundle, using the existing `root` bundle.
 2. Instead of editing your new language bundle, edit the JavaScript files in the `root` directory.
+
+# Translating custom sort options
+
+Custom sort options can be configured in the configuration file (`search.sortOptions` property).  To translate these, use the value `null` for the `label` property, and define a translation string `search.resultsSort.<option ID>`.
+
+For example, the sort option `"author": { "sort": "author:increasing", "label": null }` can be translated using the translation string `search.resultsSort.author`.
