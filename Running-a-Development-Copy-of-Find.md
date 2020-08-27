@@ -14,7 +14,7 @@ It's important to run the `install` step, as this "installs" the modules to your
 
 Find runs on Java 8 or 11.
 
-- `cd` into either `idol`.
+- `cd` into `idol`.
 - Run `mvn spring-boot:run -Didol.find.home=<path_to_find_home_directory>`.  You will need to create a home directory for Find - have a look at [[Home-directory]].
 
 Any changes you make to Java files will be recompiled and redeployed automatically.
