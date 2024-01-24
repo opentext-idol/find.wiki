@@ -12,7 +12,7 @@ It's important to run the `install` step, as this "installs" the modules to your
 
 ## Step Two: Use Spring Boot to run a local server
 
-Find runs on Java 8 or 11.
+Find runs on Java 17.
 
 - `cd` into `idol`.
 - Run `mvn spring-boot:run -Didol.find.home=<path_to_find_home_directory>`.  You will need to create a home directory for Find - have a look at [[Home-directory]].
@@ -32,5 +32,3 @@ This will take any changes you make to static files (HTML, CSS, JavaScript, imag
 - Navigate to http://localhost:8080 and you should see Find.  A config file has been generated in the Find home directory that you specified on the command line in step two.
 
 Any code changes you make will appear after a short delay (should be less than a couple of seconds) - refresh your browser to pick up client side changes.
-
-You now want to read [[Configuring Find for IDOL]] to get Find configured.
