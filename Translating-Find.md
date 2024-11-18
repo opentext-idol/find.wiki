@@ -14,8 +14,9 @@ Let's translate Find into French.
 2. Open `bundle.js` - this is the master list of all translations - `root` is the default language, and an `en-gb` dummy translation has been provided as an example.
 3. Add a new key-value pair to `bundle.js`.  The key should be the [RFC 1766](https://www.ietf.org/rfc/rfc1766.txt) language tag (e.g. `fr-ca` for French (Canadian), `nv` for Navajo, etc).  The value should be `true`, to enable the new translation.
 4. Add the same key-value pair to `errors.js` and `indexes.js`.
-5. Copy the `root` directory and give you copy the same name as the language tag you have added to the JavaScript files, e.g. `fr-ca`.
+5. Copy the `root` directory and give your copy the same name as the language tag you have added to the JavaScript files, e.g. `fr-ca`.
 6. Open and edit all of the JavaScript files in your new folder.  Replace the values of each key-value pair with your translations.  Make sure that you match up all `"` and `'` characters - using a tool like [JSLint](http://www.jslint.com/) to check your syntax would be a good idea here (expect it to produce warnings, but keep an eye out for `Unclosed string.` messages)
+7. Repeat steps (5) and (6) for the secondary i18n bundles directory: [idol/src/main/public/static/js/find/idol/nls/root/](https://github.com/microfocus-idol/find/blob/master/webapp/idol/src/main/public/static/js/find/idol/nls/root/)
 7. Build and deploy Find.  Your translation is now available!
 
 # Replacing the default language bundle
