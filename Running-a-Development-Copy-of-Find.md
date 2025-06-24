@@ -12,7 +12,7 @@ It's important to run the `install` step, as this "installs" the modules to your
 
 ## Step Two: Use Spring Boot to run a local server
 
-Find runs on Java 17.
+Find runs on Java 17 or 21.
 
 - `cd` into `idol`.
 - Run `mvn spring-boot:run -Didol.find.home=<path_to_find_home_directory>`.  You will need to create a home directory for Find - have a look at [[Home-directory]].
