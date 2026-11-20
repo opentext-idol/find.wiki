@@ -1,47 +1,35 @@
 # What is Find?
 
-Find is an end-user search interface for [Micro Focus IDOL](https://software.microfocus.com/en-us/products/information-data-analytics-idol/overview).
+Find is an end-user search interface for [OpenText Knowledge Discovery](https://www.opentext.com/uk/products/knowledge-discovery).
 
 # Guide
 
-## Find Admin Guide
+This guide covers advanced modifications. Consult the [Find Administration Guide](https://www.microfocus.com/documentation/idol/) for simple configuration and customization options.
 
-There is a Find Admin Guide on the [Micro Focus IDOL documentation page](https://www.microfocus.com/documentation/idol/) . Please use the version appropriate for the version of Find that you're using, e.g. [12.0](https://www.microfocus.com/documentation/idol/IDOL_12_0/Find_12.0_Documentation.zip).  This explains how to run a production copy of Find, and how to configure the application.
-
-You can get official builds of Find from the Micro Focus product downloads page; this wiki is mainly for people who want to build it themselves to apply their own modifications. 
-
-## Compiling and Running Find
-
-### Basics
+# Compiling and running Find
 
 - [[Building Find]] - how to get the code and compile a copy of Find
-- [[Running a Development Copy of Find]] - how to test your changes
+- [[Running a development copy of Find]] - how to test your changes
+- [[Running a production copy of Find]] - how to deploy your changed version of Find
 
-### Advanced
+# Modifying Find
 
-- [[Understanding the Code Structure]] - info about what's going on under the surface
-- [[JetBrains IntelliJ IDEA]] - setting up the IntelliJ IDE to run Find
-
-## Modifying Find
-
-- [[Changing the logo]]
+- [[Changing logos]]
 - [[Translating Find]]
+- [[Understanding the code]] - info about what's going on under the surface
+- [[Creating widgets]]
+- [[Field usage]]
 
 # What license does it use?
 
-The MIT license - see [the license file](https://github.com/microfocus-idol/find/blob/master/LICENSE) for details
+The MIT license - see [the license file](https://github.com/opentext-idol/find/blob/master/LICENSE) for details.
 
-# Branches and Tags
+# Repository structure
 
-We use [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) for our branching model.
-
-## Branch Structure
-
-- `master` is the latest released version of the code
-- `develop` is the bleeding edge version of the code, which will contain unreleased and potentially unstable features
-- `feature/*` contains unfinished features that are not yet ready for release
-- `onprem-release/*` branches track released version of Find for IDOL customers.
-- Any other branches can be safely ignored at this stage.  Treat them as feature branches.
+- `master` is the latest version of the code.
+- `feature/*` contains unfinished features that are not yet ready for release.
+- `release/*` contains temporary release branches.
+- Tags exist for each released version, e.g. `26.1.0`.
 
 # Contributing
 
@@ -49,4 +37,4 @@ If you want to contribute to Find, please open a pull request and send us some c
 
 # Support
 
-If you are an Micro Focus IDOL Express or Micro Focus IDOL Premium customer, support for Find is available to you via Customer Support, but only if you are running a version of Find which is distributed on the Big Data Download Center.  **No support is provided for the open source version of Find.**
+If you are an OpenText customer, support for Find is available to you via Customer Support.  **No support is provided for the open source version of Find.**
